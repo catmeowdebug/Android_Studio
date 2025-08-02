@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Reminder App</string>
+
+    <!-- Main Activity -->
+    <string name="no_reminders">No reminders yet. Tap + to add one!</string>
+
+    <!-- Add/Edit Activity -->
+    <string name="title_hint">Reminder title</string>
+    <string name="url_hint">Optional URL (http://...)</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time</string>
+    <string name="notification_settings">Notification Settings</string>
+    <string name="enable_notification">Enable notifications</string>
+    <string name="save_reminder">Save Reminder</string>
+
+    <!-- Details Activity -->
+    <string name="time">Time</string>
+    <string name="url">URL</string>
+    <string name="open_url">Open URL</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="default_notification_channel_id">reminder_channel</string>
+    <string name ="completed">completed</string>
+    <!-- Menu Items -->
+    <string name="action_view_completed">View Completed</string>
+    <string name="mark_completed">Mark as Completed</string>
+    <string name="no_url_provided">No URL provided</string>
+
+    <!-- Notification -->
+    <string name="channel_name">Reminders</string>
+    <string name="channel_description">Reminder notifications</string>
+</resources>
